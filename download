@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Buildozer build artifacts (regenerated on every build, large, don't commit)
+.buildozer/
+bin/
+
+# Kivy's own logs
+.kivy/
